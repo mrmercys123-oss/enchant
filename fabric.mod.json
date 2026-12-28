@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "gojo",
+  "version": "${version}",
+  "name": "Gojo: Limitless",
+  "description": "Meteorite story and Gojo-style abilities",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.gojo.GojoMod"],
+    "client": ["com.example.gojo.client.GojoClient"]
+  },
+  "mixins": ["gojo.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
