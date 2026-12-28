@@ -1,0 +1,6 @@
+{
+  "enchantment.moreenchants.drill": "3x3 Drill",
+  "enchantment.moreenchants.drill.desc": "Mines a 3x3 area. Hold Shift to mine a single block.",
+  "enchantment.moreenchants.magnet": "Magnet",
+  "enchantment.moreenchants.magnet.desc": "Mined items and experience go straight to the player."
+}

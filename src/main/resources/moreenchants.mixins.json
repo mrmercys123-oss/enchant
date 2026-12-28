@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.example.moreenchants.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ExperienceOrbEntityMixin",
+    "ServerPlayerInteractionManagerMixin",
+    "ServerWorldMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

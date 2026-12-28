@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "moreenchants",
+  "version": "${version}",
+  "name": "MoreEnchants",
+  "description": "3x3 drill and magnet enchantments, combinable damage and protection enchantments.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.moreenchants.MoreEnchants"] },
+  "mixins": ["moreenchants.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
